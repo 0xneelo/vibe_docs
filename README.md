@@ -43,6 +43,8 @@ Source for the papers is under **`Docs/public/`**—one top-level folder per num
 | **14_information_trade_convergence** | Information and trade convergence, verification layer |
 | **15_funding_model** | Funding-rate engine: derivation, defenses, scenarios; ties to simulators above |
 | **16_listing_additional** | Field notes: long-tail perps (CLOBs, pools, flow-sensitive venues), liquidity as trader UX |
+| **17_referral_program** | Referral program architecture: rakeback, points, access phasing |
+| **18_integration_guide** | Integration guide for partners: listing API, market data, pool operations, embedded trading |
 
 ## Papers (themes)
 

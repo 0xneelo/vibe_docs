@@ -44,6 +44,19 @@ export type ChangelogEntryResolved = ChangelogEntry & { date: string };
 
 export const changelogEntries: ChangelogEntry[] = [
   {
+    id: "integration-guide",
+    dateManual: "2026-12-09",
+    title: "Chapter 18: Integration Guide",
+    description:
+      "New technical chapter for partners: integration paths, wallet sign-in, the permissionless listing API, status and refund handling, market data and deep links, pool operations, embedded trading with the SYMMIO Trading SDK, affiliate fee share, chains, errors, and a launchpad checklist.",
+    href: "/chapters/18-integration-guide",
+    linkLabel: "Open chapter",
+    impact: "major",
+    tags: ["docs", "chapter"],
+    filesChanged: 17,
+    newChapter: true,
+  },
+  {
     id: "referral-program-architecture",
     dateManual: "2026-04-13",
     title: "Chapter 17: Referral Program Architecture",
